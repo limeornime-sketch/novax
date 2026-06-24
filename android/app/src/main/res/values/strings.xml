@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Novax</string>
+    <string name="feed">الخلاصة</string>
+    <string name="chats">الدردشات</string>
+    <string name="servers">الخوادم</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="type_message">اكتب رسالة...</string>
+    <string name="online">متصل الآن</string>
+    <string name="typing">يكتب...</string>
+    <string name="voice_call">مكالمة صوتية</string>
+    <string name="video_call">مكالمة فيديو</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="register">إنشاء حساب</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="error_network">خطأ في الاتصال</string>
+</resources>
